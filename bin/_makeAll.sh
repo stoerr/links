@@ -16,4 +16,6 @@ else
   echo "New embeddings.json is empty, not replacing existing file"
   rm db/embeddings.json.new
 fi
+echo $(basename $0): success
+
 
