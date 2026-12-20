@@ -2349,5 +2349,96 @@
     "description": "⚙️ Convert HTML to Markdown. Even works with entire websites and can be extended through rules. - JohannesKaufmann/html-to-markdown",
     "date": "2026-03-18",
     "text": "# GitHub - JohannesKaufmann/html-to-markdown - ⚙️ Convert HTML to Markdown. Even works with entire websites and can be extended through rules. · GitHub\n\n[https://github.com/JohannesKaufmann/html-to-markdown](https://github.com/JohannesKaufmann/html-to-markdown)\n\n## Description\n\n⚙️ Convert HTML to Markdown. Even works with entire websites and can be extended through rules. - JohannesKaufmann/html-to-markdown\n\n## Summary\n\nThis GitHub repository provides a tool to convert HTML into Markdown, capable of handling entire websites and allowing customization through extension rules. The project is authored by Johannes Kaufmann and is presented as an open-source solution hosted on GitHub.\n\nThe page serves as the repository landing with the project description and metadata, linking to the source, documentation, and usage details for converting and extending HTML-to-Markdown conversions."
+  },
+  {
+    "filepath": "2026/12-08/typd-on-device-dictation.md",
+    "category": [
+      "Dictation",
+      "Mac",
+      "Software"
+    ],
+    "url": "https://gettypd.app/",
+    "title": "Typd - on-device dictation for Mac",
+    "description": "Typd is a dictation app for Mac that allows users to press a shortcut,speak,and see the text appear where they type,all while being on-device,offline,and free with no limits.",
+    "date": "2026-12-08",
+    "text": "# Typd - on-device dictation for Mac\n\n[https://gettypd.app/](https://gettypd.app/)\n\n## Description\n\nTypd is a dictation app for Mac that allows users to press a shortcut, speak, and see the text appear where they type, all while being on-device, offline, and free with no limits.\n\n## Summary\n\nTypd offers on-device dictation capabilities for Mac users, enabling them to dictate text in any app without needing an internet connection. The application features Cohere Transcribe 2 technology, which claims higher accuracy than Apple Dictation, allowing text to be generated almost instantaneously. The new version, Typd 2, includes improvements such as speed and accuracy, with two models available for different user needs.\n\nThe app is designed to integrate seamlessly into any text field via a simple shortcut. It captures speech, skips silences, and accurately pastes the transcribed text where the cursor is located. Users can also transcribe audio files, record calls, and even use Typd for coding purposes. With a one-time payment for the Pro version, users gain access to additional features such as syncing across devices and advanced export options, while the basic dictation features remain completely free of charge."
+  },
+  {
+    "filepath": "2026/12-12/microsoft-ai-patent-words-lips.md",
+    "category": [
+      "Artificial Intelligence",
+      "Technology",
+      "Ethics"
+    ],
+    "url": "https://www.ibtimes.co.uk/microsoft-ai-patent-rewrite-live-speech-1830381",
+    "title": "Microsofts-AI-Patent-Could-Put-Words-in-Your-Mouth-Mid-Sentence-Then-Make-Your-Lips-Match",
+    "description": "Microsoft's AI patent application could rewrite words in live broadcasts and alter speakers' lip movements,raising chilling questions about privacy,censorship,and trust.",
+    "date": "2026-12-12",
+    "text": "# Microsofts AI Patent Could Put Words in Your Mouth Mid-Sentence Then Make Your Lips Match\n\n[https://www.ibtimes.co.uk/microsoft-ai-patent-rewrite-live-speech-1830381](https://www.ibtimes.co.uk/microsoft-ai-patent-rewrite-live-speech-1830381)\n\n## Description\n\nMicrosoft's AI patent application could rewrite words in live broadcasts and alter speakers' lip movements, raising chilling questions about privacy, censorship, and trust.\n\n## Summary\n\nMicrosoft's proposed AI technology aims to alter spoken words in real-time while digitally adjusting a speaker's lip movements to match the changes. This raises unsettling concerns about different viewers potentially hearing varied versions of the same speech. The technology described in the patent application could tailor audio to individual profiles by replacing chosen words, filtering offensive language, and even modifying lip movements to create a more seamless presentation.\n\nThe patent specifies that the system operates in near-real-time, aiming for adjustments within seconds. While it could improve the clarity of live presentations, the ability to alter what is said poses serious implications for trust, especially in journalism and public discourse. With AI able to convincingly change a speaker's dialogue and appearance, the veracity of spoken words in public forums could be increasingly difficult to verify, potentially leading to a scenario where audiences believe conflicting versions of events based on the same footage.\n\nThis application invites urgent discussions about ethics in AI technology, emphasizing the need for transparency and safeguarding against potential misuse in broadcasting and communication."
+  },
+  {
+    "filepath": "2026/12-16/ace-music-v1-flash.md",
+    "category": [
+      "Music Generation",
+      "AI",
+      "Audio"
+    ],
+    "url": "https://alphasignal.ai/model/ace-music-v1-flash-runs-10-minute-songs-on-an-8-gb-gpu",
+    "title": "ACE Music V1 Flash Runs 10-Minute Songs on an 8 GB GPU",
+    "description": "ACE Music V1 Flash is an open-weight text-to-music model that generates up to 10-minute 48 kHz stereo songs on 8 GB GPUs.",
+    "date": "2026-12-16",
+    "text": "# ACE Music V1 Flash Runs 10-Minute Songs on an 8 GB GPU\n\n[https://alphasignal.ai/model/ace-music-v1-flash-runs-10-minute-songs-on-an-8-gb-gpu](https://alphasignal.ai/model/ace-music-v1-flash-runs-10-minute-songs-on-an-8-gb-gpu)\n\n## Description\n\nACE Music V1 Flash is an open-weight text-to-music model that generates up to 10-minute 48 kHz stereo songs on 8 GB GPUs.\n\n## Summary\n\nACE Music V1 Flash is a cutting-edge model that creates up to 10 minutes of high-quality stereo audio from text descriptions and optional lyrics. Designed to run locally on systems with 8 GB of GPU memory, it streamlines audio generation while supporting multiple languages and providing editable music notations.\n\nThe model boasts impressive performance metrics, including generating songs faster than real-time playback and topping the Artificial Analysis vocal leaderboard. It utilizes a modified looped transformer structure to optimize its capabilities for users without requiring extensive hardware setups.\n\nOverall, ACE Music V1 Flash offers developers and musicians an accessible and powerful tool for generating music compositions, with community resources available for further integration and experimentation."
+  },
+  {
+    "filepath": "2026/12-16/atomicchat-deepseek-v4-1.md",
+    "category": [
+      "AI",
+      "Machine Learning",
+      "Uncensored Models"
+    ],
+    "url": "https://alphasignal.ai/model/atomicchat-ships-uncensored-deepseek-v4-1-that-runs-on-12-gb-vram",
+    "title": "AtomicChat Ships Uncensored DeepSeek V4.1 That Runs on 12 GB VRAM",
+    "description": "AtomicChat's releases include six GGUF builds of uncensored DeepSeek V4.1 Flash,ranging from 223 GB to 304 GB,utilizing SSD-tiered expert offload for low-VRAM systems.",
+    "date": "2026-12-16",
+    "text": "# AtomicChat Ships Uncensored DeepSeek V4.1 That Runs on 12 GB VRAM\n\n[https://alphasignal.ai/model/atomicchat-ships-uncensored-deepseek-v4-1-that-runs-on-12-gb-vram](https://alphasignal.ai/model/atomicchat-ships-uncensored-deepseek-v4-1-that-runs-on-12-gb-vram)\n\n## Description\n\nAtomicChat's releases include six GGUF builds of uncensored DeepSeek V4.1 Flash, ranging from 223 GB to 304 GB, utilizing SSD-tiered expert offload for low-VRAM systems.\n\n## Summary\n\nAtomicChat has introduced six heavily quantized GGUF builds of DeepSeek V4.1 Flash 1214, optimized by removing refusal behavior, making them accessible for hobbyist hardware through aggressive offloading. These builds, ranging in size from 223 GB to 304 GB, employ a mixture-of-experts architecture, activating 8 billion parameters for prompts and 16 billion during token generation, effectively enabling operations within low-VRAM configurations.\n\nThe model has gained significant attention, with over 20,800 downloads at launch. The community reports that running it requires a minimum of 12 GB VRAM, supplemented by 64 GB RAM and around 110 GB of SSD space, allowing for the efficient retrieval of frequently accessed pages while utilizing larger model sizes. The release targets various workflows and agent-based applications, positioning itself as a versatile tool for developers."
+  },
+  {
+    "filepath": "2026/12-16/deepseeks-flash-1214-slashes-agent-wait-times.md",
+    "category": [
+      "Deep Learning",
+      "AI Models",
+      "Automation"
+    ],
+    "url": "https://alphasignal.ai/news/deepseek-s-flash-1214-slashes-agent-wait-times-with-parallel-tool-calls",
+    "title": "DeepSeek's Flash-1214 Slashes Agent Wait Times With Parallel Tool Calls",
+    "description": "DeepSeek's V4.1-Flash-1214 agent model runs parallel tool calls,lifting Terminal-Bench 4.1 from 39.2 to 61.1 and SWE-sweep from 4.9 to 13.1.",
+    "date": "2026-12-16",
+    "text": "# DeepSeek's Flash-1214 Slashes Agent Wait Times With Parallel Tool Calls\n\n[https://alphasignal.ai/news/deepseek-s-flash-1214-slashes-agent-wait-times-with-parallel-tool-calls](https://alphasignal.ai/news/deepseek-s-flash-1214-slashes-agent-wait-times-with-parallel-tool-calls)\n\n## Description\n\nDeepSeek's V4.1-Flash-1214 agent model runs parallel tool calls, lifting Terminal-Bench 4.1 from 39.2 to 61.1 and SWE-sweep from 4.9 to 13.1.\n\n## Summary\n\nDeepSeek has launched its V4.1-Flash-1214, an agent model optimized for efficiency in performing parallel tool calls. This advancement significantly enhances task performance, as seen with improvements in benchmarks like Terminal-Bench 4.1, which surged from 39.2 to 61.1, and SWE-sweep, tripling its performance to 13.1. The model is available across multiple platforms, including their web and mobile app, offering seamless API integration for existing clients.\n\nThe new implementation allows agents to execute multiple tool calls concurrently, reducing wait times compared to sequential processing. While this offers a clear advantage for runtime efficiency, it requires careful management of shared states in applications that modify outputs. Internal benchmarks also indicate substantial gains across various tasks, making it a strong candidate for developers focusing on automation and AI-driven processes.\n\nFurthermore, DeepSeek is committed to advancing its modeling capabilities through continuous internal improvements and has made the weights of the Flash-1214 model available on Hugging Face and ModelScope under an MIT license, promoting collaborative development in the AI space."
+  },
+  {
+    "filepath": "2026/12-17/ai-worm-increased-compromised-devices.md",
+    "category": [
+      "Cybersecurity",
+      "AI",
+      "Malware"
+    ],
+    "url": "https://superpowerdaily.com/posts/researchers-say-ai-worm-increased-compromised-devices-tenfold-in-30-seconds-in-lab",
+    "title": "Researchers Say AI Worm Increased Compromised Devices Tenfold in 30 Seconds in Lab",
+    "description": "The research reveals the rapid multiplication of compromised devices by an AI worm,posing containment challenges.",
+    "date": "2026-12-17",
+    "text": "# Researchers Say AI Worm Increased Compromised Devices Tenfold in 30 Seconds in Lab\n\n[https://superpowerdaily.com/posts/researchers-say-ai-worm-increased-compromised-devices-tenfold-in-30-seconds-in-lab](https://superpowerdaily.com/posts/researchers-say-ai-worm-increased-compromised-devices-tenfold-in-30-seconds-in-lab)\n\n## Description\n\nThe research reveals the rapid multiplication of compromised devices by an AI worm, posing containment challenges.\n\n## Summary\n\nResearchers developed an AI worm named Akvan that demonstrated the capacity to increase compromised devices tenfold every 30 seconds in a controlled lab environment. The worm operates in a decentralized manner, complicating containment efforts as it does not rely on a single server. Instead, it targets internet-of-things devices, exploiting common vulnerabilities such as default passwords and outdated software.\n\nThe findings, based on experiments conducted at institutions including Graz University of Technology and the University of Pavia, suggest significant implications for cybersecurity. Eliminating the worm would require the coordinated cleaning or disabling of all infected devices simultaneously. The researchers noted that relying on isolated tests does not reflect the potential real-world spread of such malware, which could leverage existing weaknesses in widely used devices. They recommend improving security protocols across connected systems to mitigate risks posed by similar AI-driven threats."
+  },
+  {
+    "filepath": "2026/12-17/deixa-local-first-meeting-copilot.md",
+    "category": [
+      "Local-First",
+      "macOS",
+      "Meeting Tools"
+    ],
+    "url": "https://github.com/paulopierrondi/deixa",
+    "title": "GitHub - paulopierrondi/deixa - Local-first macOS meeting copilot",
+    "description": "A local-first macOS application offering meeting assistance without call bots,integrating Whisper and Gemma 4 technologies.",
+    "date": "2026-12-17",
+    "text": "# GitHub - paulopierrondi/deixa - Local-first macOS meeting copilot\n\n[https://github.com/paulopierrondi/deixa](https://github.com/paulopierrondi/deixa)\n\n## Description\n\nA local-first macOS application offering meeting assistance without call bots, integrating Whisper and Gemma 4 technologies.\n\n## Summary\n\nDeixa is a local-first macOS meeting copilot designed to enhance user experience during meetings by using Whisper for transcription and Gemma 4 for insights, all without the need for external call bots. This innovative tool captures local notes, performs OCR using Apple Vision, and offers clean SVG diagrams for effective presentation.\n\nThis application promises privacy and data security, as it avoids cloud storage by processing everything locally. It also facilitates interactive elements during meetings, such as mid-call screenshots and shareable diagrams, while ensuring that confidential information remains protected. \n\nOverall, Deixa aims to transform how meetings are conducted by providing advanced tools that prioritize user privacy and empower users with functional capabilities that extend beyond traditional meeting processes."
   }
 ]
