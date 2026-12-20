@@ -142,7 +142,7 @@ function linkCardHtml(link) {
     const body = link.text.replace(/^# .*\n?/, ''); // the title is already in the heading
     return `
         <div class="linkDisplay">
-            <h2><a href="${linkDescriptionHref(link)}" target="_blank" rel="noopener">${esc(link.title)}</a>
+            <h2><a href="${linkDescriptionHref(link)}">${esc(link.title)}</a>
                 <a href="${esc(link.url)}" target="_blank" rel="noopener">[&#8599;]</a></h2>
             <p>${categoryLinksHtml(link)}${date ? ` - ${esc(date)}` : ''}</p>
             <details>
@@ -155,7 +155,7 @@ function linkCardHtml(link) {
 function linkListHtml(list) {
     const items = list.map(link => `
         <li><span class="date">${esc(linkDate(link))}</span>
-            <a href="${linkDescriptionHref(link)}" target="_blank" rel="noopener">${esc(link.title)}</a>
+            <a href="${linkDescriptionHref(link)}">${esc(link.title)}</a>
             <a href="${esc(link.url)}" target="_blank" rel="noopener">[&#8599;]</a>
             <span class="cats">${categoryLinksHtml(link)}</span></li>`).join('');
     return `<ul class="link-list">${items}</ul>`;
@@ -172,7 +172,7 @@ function linkDescriptionHref(link) {
 }
 
 // Rendered markdown comes from the link files, so it is sanitized before insertion:
-// only a small set of tags and safe attributes survive. Links open in a new tab.
+// only a small set of tags and safe attributes survive. External links open in a new tab, internal ones in the same window.
 const ALLOWED_TAGS = new Set(['A', 'P', 'BR', 'STRONG', 'B', 'EM', 'I', 'CODE', 'PRE', 'UL', 'OL', 'LI',
     'BLOCKQUOTE', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'HR', 'TABLE', 'THEAD', 'TBODY', 'TR', 'TH', 'TD', 'SPAN', 'DIV']);
 const ALLOWED_ATTRS = new Set(['href', 'title', 'class']);
@@ -195,8 +195,12 @@ function sanitizeNode(node) {
             if (!ALLOWED_ATTRS.has(name) || (name === 'href' && !safeHref)) child.removeAttribute(attr.name);
         }
         if (child.tagName === 'A' && child.hasAttribute('href')) {
-            child.setAttribute('target', '_blank');
-            child.setAttribute('rel', 'noopener');
+            let external = false;
+            try { external = new URL(child.getAttribute('href'), location.href).origin !== location.origin; } catch (e) { external = true; }
+            if (external) {
+                child.setAttribute('target', '_blank');
+                child.setAttribute('rel', 'noopener');
+            }
         }
         sanitizeNode(child);
     }
