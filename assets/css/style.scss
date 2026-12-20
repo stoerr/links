@@ -12,3 +12,24 @@
 .linkDisplay details summary {
     display: list-item;
 }
+
+.link-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.link-list li {
+    margin: 0.3em 0;
+}
+
+.link-list .date {
+    color: #888;
+    font-variant-numeric: tabular-nums;
+    margin-right: 0.5em;
+}
+
+.link-list .cats {
+    color: #666;
+    font-size: smaller;
+    margin-left: 0.5em;
+}
